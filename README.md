@@ -3,6 +3,24 @@
 Website company profile + panel admin. PHP 8 native (tanpa framework), MySQL/MariaDB via PDO,
 CSS & JS ditulis sendiri (tanpa library).
 
+**[Lihat pratinjau website](https://claude.ai/artifact/GLwaZDAogea7smFwS2cEqQ)** (versi statis: formulir kontak tidak mengirim pesan)
+
+## Tampilan
+
+### Desktop
+
+![Beranda di desktop](docs/desktop-beranda.webp)
+
+![Daftar layanan di desktop](docs/desktop-layanan.webp)
+
+### HP
+
+<p>
+  <img src="docs/hp-beranda.webp" width="32%" alt="Beranda di HP">
+  <img src="docs/hp-layanan.webp" width="32%" alt="Kartu layanan yang bisa digeser di HP">
+  <img src="docs/hp-menu.webp" width="32%" alt="Menu lembar bawah di HP">
+</p>
+
 ## Struktur
 
 ```
