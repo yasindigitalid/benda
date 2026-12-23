@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /contact.php
+Disallow: /config/
+Disallow: /includes/
+Disallow: /storage/
+Disallow: /database/
+Disallow: /uploads/
+
+Sitemap: https://www.berkahnusantaradamai.com/sitemap.xml

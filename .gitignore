@@ -1,0 +1,18 @@
+# Rahasia & pengaturan per server
+config/config.php
+*.local.*
+.env*
+
+# Data pengunjung (pesan form tanpa database, penanda rate limit)
+storage/*
+!storage/.htaccess
+
+# Lain-lain
+*.log
+*.bak
+*.zip
+.claude/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
